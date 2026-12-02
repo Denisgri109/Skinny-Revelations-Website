@@ -6,13 +6,21 @@
 <title>Support · Skinny Fat Productions</title>
 <meta name="description" content="Help with apps from Skinny Fat Productions: contact details, purchases, refunds and data deletion.">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">Skinny Fat Productions</a>
-    <nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">SF</span>
+      <span>Skinny Fat Productions</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
       <a href="index.html">Apps</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -21,50 +29,98 @@
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+  <div class="container">
 
-  <h1>Support</h1>
-  <p class="lead">Need help with one of our apps? Here's how to reach us and fix the most common problems.</p>
+    <div class="page-head">
+      <p class="eyebrow">Help</p>
+      <h1>Support</h1>
+      <p class="lead">Need help with one of our apps? Here's how to reach us and fix the most common problems.</p>
+    </div>
 
-  <h2 id="contact">Contact us</h2>
-  <address>
-    Skinny Fat Productions<br>
-    Venture Hub, 136 Capel Street<br>
-    Dublin 1, Dublin, D01 T2C9<br>
-    Ireland
-  </address>
-  <p>Email: our email address will be added here shortly.</p>
-  <p>To help us help you quickly, please tell us:</p>
-  <ul>
-    <li>which app it's about;</li>
-    <li>your device (for example iPhone 15 or Samsung Galaxy S24) and its system version;</li>
-    <li>what happened, and what you expected to happen.</li>
-  </ul>
+    <div class="panels">
 
-  <h2 id="purchases">Purchases</h2>
-  <ul>
-    <li><strong>Something you bought didn't unlock:</strong> make sure you're signed in to the same Apple or Google account you bought it with, then use the app's restore option, where it has one.</li>
-    <li><strong>New phone:</strong> things you buy once and keep, such as removing ads, can be restored on a new device with the same Apple or Google account.</li>
-  </ul>
+      <section class="panel wide" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span>
+          Contact us
+        </h2>
+        <div class="contact-grid">
+          <div>
+            <address>
+              Skinny Fat Productions<br>
+              Venture Hub, 136 Capel Street<br>
+              Dublin 1, Dublin, D01 T2C9<br>
+              Ireland
+            </address>
+            <p class="muted" style="margin-top: 12px;">Email: our email address will be added here shortly.</p>
+          </div>
+          <div>
+            <p>To help us help you quickly, please tell us:</p>
+            <ul>
+              <li>which app it's about;</li>
+              <li>your device (for example iPhone 15 or Samsung Galaxy S24) and its system version;</li>
+              <li>what happened, and what you expected to happen.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-  <h2 id="refunds">Refunds</h2>
-  <p>All purchases in our apps go through Apple or Google, so they handle refunds. We can't see your payment or refund it ourselves.</p>
-  <ul>
-    <li><strong>iPhone and iPad:</strong> request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
-    <li><strong>Android:</strong> follow Google's guide to <a href="https://support.google.com/googleplay/answer/2479637">refunds on Google Play</a>.</li>
-  </ul>
-  <p>Your rights as a consumer apply as well. See our <a href="terms.html#consumer-rights">Terms of Use</a>.</p>
+      <section class="panel" id="purchases" aria-labelledby="purchases-title">
+        <h2 id="purchases-title">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>
+          Purchases
+        </h2>
+        <ul>
+          <li><strong>Something you bought didn't unlock:</strong> make sure you're signed in to the same Apple or Google account you bought it with, then use the app's restore option, where it has one.</li>
+          <li><strong>New phone:</strong> things you buy once and keep, such as removing ads, can be restored on a new device with the same Apple or Google account.</li>
+        </ul>
+      </section>
 
-  <h2 id="data">Your data</h2>
-  <p>To see what an app collects, or to ask us to delete your data, see <a href="privacy.html#delete-your-data">Deleting your data</a> in our Privacy Policy. Data saved only on your phone is removed when you delete the app.</p>
+      <section class="panel" id="refunds" aria-labelledby="refunds-title">
+        <h2 id="refunds-title">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/><path d="M12 8v4l2.5 2"/></svg></span>
+          Refunds
+        </h2>
+        <p>All purchases in our apps go through Apple or Google, so they handle refunds. We can't see your payment or refund it ourselves.</p>
+        <div class="buttons">
+          <a class="btn" href="https://reportaproblem.apple.com">iPhone and iPad refunds →</a>
+          <a class="btn" href="https://support.google.com/googleplay/answer/2479637">Google Play refunds →</a>
+        </div>
+        <p class="muted" style="margin-top: 14px;">Your rights as a consumer apply as well. See our <a href="terms.html#consumer-rights">Terms of Use</a>.</p>
+      </section>
 
+      <section class="panel wide" id="data" aria-labelledby="data-title">
+        <h2 id="data-title">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.3-7.5 9.5-4.4-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          Your data
+        </h2>
+        <p>To see what an app collects, or to ask us to delete your data, see <a href="privacy.html#delete-your-data">Deleting your data</a> in our Privacy Policy. Data saved only on your phone is removed when you delete the app.</p>
+      </section>
+
+    </div>
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>© 2026 Skinny Fat Productions. Registered in Ireland, company number 830576.</p>
-    <p>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-company">
+        <a class="brand" href="index.html">
+          <span class="mark" aria-hidden="true">SF</span>
+          <span>Skinny Fat Productions</span>
+        </a>
+        <p>Registered in Ireland, company number 830576.<br>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and support">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Skinny Fat Productions</p>
+    </div>
   </div>
 </footer>
 

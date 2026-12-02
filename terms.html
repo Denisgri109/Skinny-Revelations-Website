@@ -6,13 +6,21 @@
 <title>Terms of Use · Skinny Fat Productions</title>
 <meta name="description" content="Terms of Use for the website and mobile apps of Skinny Fat Productions, Dublin, Ireland.">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">Skinny Fat Productions</a>
-    <nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">SF</span>
+      <span>Skinny Fat Productions</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
       <a href="index.html">Apps</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html" aria-current="page">Terms</a>
@@ -21,37 +29,49 @@
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+  <div class="container">
 
-  <h1>Terms of Use</h1>
-  <p class="updated">Effective 2 December 2026 · Last updated 2 December 2026</p>
+    <div class="page-head">
+      <p class="eyebrow">Legal</p>
+      <h1>Terms of Use</h1>
+      <p class="dates"><span>Effective 2 December 2026</span><span>Last updated 2 December 2026</span></p>
+    </div>
 
-  <div class="box">
+    <div class="doc">
+
+    <details class="toc" id="toc">
+      <summary>On this page</summary>
+      <ol>
+            <li><a href="#about">About these terms</a></li>
+            <li><a href="#who-we-are">Who we are</a></li>
+            <li><a href="#licence">Your licence to use our apps</a></li>
+            <li><a href="#rules">What you mustn't do</a></li>
+            <li><a href="#age">Age</a></li>
+            <li><a href="#purchases">Purchases and virtual items</a></li>
+            <li><a href="#consumer-rights">Your rights as a consumer</a></li>
+            <li><a href="#ads">Ads</a></li>
+            <li><a href="#our-content">Our content</a></li>
+            <li><a href="#changes-to-apps">Updates and changes to our apps</a></li>
+            <li><a href="#liability">Our responsibility to you</a></li>
+            <li><a href="#ending">Ending these terms</a></li>
+            <li><a href="#apple">Apps downloaded from Apple's App Store</a></li>
+            <li><a href="#google">Apps downloaded from Google Play</a></li>
+            <li><a href="#law">Law and disputes</a></li>
+            <li><a href="#changes">Changes to these terms</a></li>
+            <li><a href="#contact">Contact us</a></li>
+          </ol>
+    </details>
+    <script>
+      // On wide screens, show the contents list open beside the text.
+      if (window.matchMedia("(min-width: 960px)").matches) document.getElementById("toc").open = true;
+    </script>
+
+    <article class="prose">
+
+  <div class="summary">
     <p><strong>The short version.</strong> You may use our apps on your own devices for your own enjoyment. Purchases and refunds go through Apple or Google. Please don't cheat, copy or misuse our apps. Your rights as a consumer under Irish and EU law always apply, and nothing here takes them away.</p>
   </div>
-
-  <nav class="box contents" aria-label="Contents">
-    <p><strong>Contents</strong></p>
-    <ol>
-      <li><a href="#about">About these terms</a></li>
-      <li><a href="#who-we-are">Who we are</a></li>
-      <li><a href="#licence">Your licence to use our apps</a></li>
-      <li><a href="#rules">What you mustn't do</a></li>
-      <li><a href="#age">Age</a></li>
-      <li><a href="#purchases">Purchases and virtual items</a></li>
-      <li><a href="#consumer-rights">Your rights as a consumer</a></li>
-      <li><a href="#ads">Ads</a></li>
-      <li><a href="#our-content">Our content</a></li>
-      <li><a href="#changes-to-apps">Updates and changes to our apps</a></li>
-      <li><a href="#liability">Our responsibility to you</a></li>
-      <li><a href="#ending">Ending these terms</a></li>
-      <li><a href="#apple">Apps downloaded from Apple's App Store</a></li>
-      <li><a href="#google">Apps downloaded from Google Play</a></li>
-      <li><a href="#law">Law and disputes</a></li>
-      <li><a href="#changes">Changes to these terms</a></li>
-      <li><a href="#contact">Contact us</a></li>
-    </ol>
-  </nav>
 
   <h2 id="about">1. About these terms</h2>
   <p>These terms are an agreement between you and Skinny Fat Productions. They apply when you use this website or any app or game we publish ("our apps"). By downloading or using one of our apps, you agree to these terms. If you don't agree, please don't use our apps.</p>
@@ -135,21 +155,40 @@
   <p>We may update these terms, for example when we release a new app or the law changes. We'll publish the new version here and change the date at the top. If a change significantly affects you, we'll also tell you in the app before it takes effect. If you don't agree with the new terms, you can stop using our apps.</p>
 
   <h2 id="contact">17. Contact us</h2>
-  <address>
+  <div class="contact-card">
+    <address>
     Skinny Fat Productions<br>
     Venture Hub, 136 Capel Street<br>
     Dublin 1, Dublin, D01 T2C9<br>
     Ireland
   </address>
-  <p>Email: our email address will be added here shortly.</p>
+    <p class="muted">Email: our email address will be added here shortly.</p>
+  </div>
 
+</article>
+    </div>
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>© 2026 Skinny Fat Productions. Registered in Ireland, company number 830576.</p>
-    <p>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-company">
+        <a class="brand" href="index.html">
+          <span class="mark" aria-hidden="true">SF</span>
+          <span>Skinny Fat Productions</span>
+        </a>
+        <p>Registered in Ireland, company number 830576.<br>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and support">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Skinny Fat Productions</p>
+    </div>
   </div>
 </footer>
 

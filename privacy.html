@@ -6,13 +6,21 @@
 <title>Privacy Policy · Skinny Fat Productions</title>
 <meta name="description" content="Privacy Policy for the website and mobile apps of Skinny Fat Productions, Dublin, Ireland.">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html">Skinny Fat Productions</a>
-    <nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">SF</span>
+      <span>Skinny Fat Productions</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
       <a href="index.html">Apps</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -21,36 +29,48 @@
   </div>
 </header>
 
-<main class="wrap">
+<main id="main">
+  <div class="container">
 
-  <h1>Privacy Policy</h1>
-  <p class="updated">Effective 2 December 2026 · Last updated 2 December 2026</p>
+    <div class="page-head">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="dates"><span>Effective 2 December 2026</span><span>Last updated 2 December 2026</span></p>
+    </div>
 
-  <div class="box">
+    <div class="doc">
+
+    <details class="toc" id="toc">
+      <summary>On this page</summary>
+      <ol>
+            <li><a href="#who-we-are">Who we are</a></li>
+            <li><a href="#what-this-covers">What this policy covers</a></li>
+            <li><a href="#website">Our website</a></li>
+            <li><a href="#apps">Our apps: what applies to all of them</a></li>
+            <li><a href="#app-details">App-by-app details</a></li>
+            <li><a href="#contacting-us">When you contact us</a></li>
+            <li><a href="#legal-bases">Why we're allowed to use your data</a></li>
+            <li><a href="#sharing">Who we share data with</a></li>
+            <li><a href="#transfers">Data processed outside Europe</a></li>
+            <li><a href="#retention">How long we keep data</a></li>
+            <li><a href="#security">How we protect data</a></li>
+            <li><a href="#your-rights">Your rights and choices</a></li>
+            <li><a href="#delete-your-data">Deleting your data</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#contact">Contact us</a></li>
+          </ol>
+    </details>
+    <script>
+      // On wide screens, show the contents list open beside the text.
+      if (window.matchMedia("(min-width: 960px)").matches) document.getElementById("toc").open = true;
+    </script>
+
+    <article class="prose">
+
+  <div class="summary">
     <p><strong>The short version.</strong> This privacy policy covers our website and every app we publish on Apple's App Store and Google Play. Our website uses no cookies, analytics or trackers. Our apps are built to collect as little as possible, and each app has its own section below listing exactly what it collects, why, who it's shared with and how to delete it. We never sell your personal data.</p>
   </div>
-
-  <nav class="box contents" aria-label="Contents">
-    <p><strong>Contents</strong></p>
-    <ol>
-      <li><a href="#who-we-are">Who we are</a></li>
-      <li><a href="#what-this-covers">What this policy covers</a></li>
-      <li><a href="#website">Our website</a></li>
-      <li><a href="#apps">Our apps: what applies to all of them</a></li>
-      <li><a href="#app-details">App-by-app details</a></li>
-      <li><a href="#contacting-us">When you contact us</a></li>
-      <li><a href="#legal-bases">Why we're allowed to use your data</a></li>
-      <li><a href="#sharing">Who we share data with</a></li>
-      <li><a href="#transfers">Data processed outside Europe</a></li>
-      <li><a href="#retention">How long we keep data</a></li>
-      <li><a href="#security">How we protect data</a></li>
-      <li><a href="#your-rights">Your rights and choices</a></li>
-      <li><a href="#delete-your-data">Deleting your data</a></li>
-      <li><a href="#children">Children</a></li>
-      <li><a href="#changes">Changes to this policy</a></li>
-      <li><a href="#contact">Contact us</a></li>
-    </ol>
-  </nav>
 
   <h2 id="who-we-are">1. Who we are</h2>
   <p>Our website and apps are made by <strong>Skinny Fat Productions</strong> ("we", "us", "our"), a company registered in Ireland with company number 830576. Our registered office is at Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
@@ -107,7 +127,7 @@
   <p>Some of our apps use software and services from other companies, such as an ad network or the game engine they're built with. Each one is named in the app's section, with a link to its own privacy policy. We only use providers that protect your data to at least the same standard as this policy and the law require, under their contract with us or their published terms.</p>
 
   <h2 id="app-details">5. App-by-app details</h2>
-  <div class="box">
+  <div class="note">
     <p><strong>We haven't published any apps yet.</strong> Before each app is released, we'll add its section here and update the date at the top of this page. Each section will list:</p>
     <ul>
       <li>the data the app collects and how it collects it;</li>
@@ -124,7 +144,7 @@
 
   <h2 id="legal-bases">7. Why we're allowed to use your data</h2>
   <p>Under the GDPR we can only use personal data when we have a legal reason, called a "legal basis". These are ours:</p>
-  <table>
+  <div class="table-wrap"><table>
     <thead>
       <tr><th>What we do</th><th>Legal basis</th></tr>
     </thead>
@@ -134,7 +154,7 @@
       <tr><td>Keeping sales and accounting records</td><td>Meeting our legal obligations, including Irish tax law (Article 6(1)(c))</td></tr>
       <tr><td>Keeping our website and apps secure and working, fixing problems, and replying to messages</td><td>Our legitimate interests in running a secure, working and affordable service, balanced against your rights (Article 6(1)(f))</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>Each app's section gives the legal basis for anything specific to that app, such as its ads.</p>
   <p>We don't make decisions about you based only on automated processing that have legal or similarly significant effects on you.</p>
 
@@ -207,21 +227,40 @@
 
   <h2 id="contact">16. Contact us</h2>
   <p>For any question about this policy or your data, or to use your rights:</p>
-  <address>
+  <div class="contact-card">
+    <address>
     Skinny Fat Productions<br>
     Venture Hub, 136 Capel Street<br>
     Dublin 1, Dublin, D01 T2C9<br>
     Ireland
   </address>
-  <p>Email: our email address will be added here shortly.</p>
+    <p class="muted">Email: our email address will be added here shortly.</p>
+  </div>
 
+</article>
+    </div>
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>© 2026 Skinny Fat Productions. Registered in Ireland, company number 830576.</p>
-    <p>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-company">
+        <a class="brand" href="index.html">
+          <span class="mark" aria-hidden="true">SF</span>
+          <span>Skinny Fat Productions</span>
+        </a>
+        <p>Registered in Ireland, company number 830576.<br>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and support">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Skinny Fat Productions</p>
+    </div>
   </div>
 </footer>
 
