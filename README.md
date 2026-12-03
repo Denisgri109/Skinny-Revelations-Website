@@ -13,6 +13,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 | `fonts/` | Baloo 2 (headings) and Nunito (text), with their SIL Open Font License files |
 | `favicon.svg` | The browser tab icon |
 | `CNAME` | Tells GitHub Pages to serve the site at skinnyfatproductions.com |
+| `app-ads.txt` | Names the Google AdMob account allowed to sell ads in our games (publisher pub-2912096280736786). AdMob reads it from the developer website listed on each store page |
 
 ## Domain and email
 

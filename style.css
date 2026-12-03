@@ -78,6 +78,9 @@ a:hover {
   text-decoration-color: var(--tomato);
 }
 
+/* The email address is one long word: let it break on very narrow screens */
+a[href^="mailto:"] { overflow-wrap: anywhere; }
+
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
