@@ -172,5 +172,32 @@
   </div>
 </footer>
 
+<script>
+  // The home page's own links (Games, Studio, See what's coming, the game icons) scroll to their section
+  // without adding #games or #studio to the address, and a visit from /#games lands on Games, then shows
+  // just skinnyfatproductions.com/. Keyboard focus moves to the section, as a normal link would do.
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var target = document.getElementById(link.getAttribute('href').slice(1));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView();
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+  });
+  window.addEventListener('load', function () {
+    if (!location.hash) return;
+    var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) {
+      var html = document.documentElement, smooth = html.style.scrollBehavior;
+      html.style.scrollBehavior = 'auto';
+      target.scrollIntoView();
+      html.style.scrollBehavior = smooth;
+    }
+    history.replaceState(null, '', location.pathname + location.search);
+  });
+</script>
+
 </body>
 </html>

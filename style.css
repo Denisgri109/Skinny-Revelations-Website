@@ -78,6 +78,9 @@ a:hover {
   text-decoration-color: var(--tomato);
 }
 
+/* A section the home page's links moved focus to (index.html's script): no ring around the whole section */
+[tabindex="-1"]:focus { outline: none; }
+
 /* The email address is one long word: let it break on very narrow screens */
 a[href^="mailto:"] { overflow-wrap: anywhere; }
 
