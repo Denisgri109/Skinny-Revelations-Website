@@ -27,7 +27,7 @@ Each image in `img/` comes from the game's own project, so it shows the game as 
 | `soldier-rush-screen.jpg`, `soldier-rush-icon.jpg` | Soldier Rush's splash screen and app icon (Unity project, `Assets/Art/UI`) |
 | `spare-a-billion-screen.jpg` | A screenshot of the 1.1.0 build at phone size |
 | `spare-a-billion-icon.jpg` | Spare a Billion's app icon (`mobile/assets/icon.png`) |
-| `ovid-screen.jpg`, `ovid-icon.jpg` | Ovid's Den screen from a test build, and its app icon |
+| `ovid-screen.jpg`, `ovid-icon.jpg` | Ovid's Catch the Glow warm-up from a test build, and its app icon |
 
 Screenshots are 600 pixels wide and icons 256 to 320 pixels, saved as JPEG. Replace them when a game's look changes.
 
