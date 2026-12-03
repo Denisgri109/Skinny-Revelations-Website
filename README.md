@@ -4,10 +4,10 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home page: the studio and its three games |
-| `privacy.html` | Privacy Policy (the URL for App Store Connect and Google Play Console) |
-| `terms.html` | Terms of Use, including Apple's required end-user terms |
-| `support.html` | Support page (the Support URL for App Store Connect) |
+| `index.html` | Home page, at https://skinnyfatproductions.com/: the studio and its three games |
+| `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion` or `#ovid`) |
+| `terms.html` | Terms of Use, at https://skinnyfatproductions.com/terms, including Apple's required end-user terms |
+| `support.html` | Support page, at https://skinnyfatproductions.com/support (the Support URL for App Store Connect) |
 | `style.css` | Shared styles (the sticker look: thick outlines, hard shadows, bright colours) |
 | `img/` | Game screenshots and app icons used on the home page |
 | `fonts/` | Baloo 2 (headings) and Nunito (text), with their SIL Open Font License files |
@@ -15,6 +15,8 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 | `CNAME` | Tells GitHub Pages to serve the site at skinnyfatproductions.com |
 | `ovid/` | Ovid's own Privacy Policy, Terms of Use and support pages (`/ovid/privacy/`, `/ovid/terms/`, `/ovid/support/`): the same text the app shows. Don't edit them here: they're made by `npm run site` in Ovid's project (`pip-app`) and copied in from its `site/ovid/` folder |
 | `app-ads.txt` | Names the Google AdMob account allowed to sell ads in our games (publisher pub-2912096280736786). AdMob reads it from the developer website listed on each store page |
+
+Pages are linked by their clean addresses, with no `.html` or `index.html` (`/`, `/privacy`, `/terms`, `/support`): GitHub Pages serves `privacy.html` for `/privacy`. If someone opens an old `.html` address, a one-line script at the top of each page shows the clean address instead.
 
 ## Domain and email
 
