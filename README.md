@@ -15,7 +15,3 @@ A plain static website: no build step, no scripts, no cookies.
 1. Add the app to `index.html` (a ready-made block is in a comment there).
 2. Add the app's own section to `privacy.html` under "App-by-app details": what it collects, why, who it's shared with, how long it's kept, and how to delete it. Update the dates at the top of the page.
 3. Make the App Store "App Privacy" answers and the Google Play "Data safety" form match that section.
-
-## Still to add
-
-- The company email address. It goes in the contact sections of `privacy.html`, `terms.html` and `support.html`.
