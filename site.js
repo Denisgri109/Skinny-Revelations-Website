@@ -85,10 +85,14 @@
 
   // A visit with a #section (Games and Studio from another page, or an app opening its own section of
   // the privacy policy) lands on that section, then shows the address without the #.
+  // It waits for the fonts too, since they change where the sections fall on a first visit.
   window.addEventListener('load', function () {
     if (!location.hash) return;
-    var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (target) goTo(target, true);
-    history.replaceState(null, '', location.pathname + location.search);
+    var fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    fonts.then(function () {
+      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) goTo(target, true);
+      history.replaceState(null, '', location.pathname + location.search);
+    });
   });
 })();
