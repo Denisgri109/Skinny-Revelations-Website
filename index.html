@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skinny Fat Productions · Mobile apps and games from Dublin</title>
-<meta name="description" content="Skinny Fat Productions is an independent mobile app and game studio in Dublin, Ireland, making apps and games for iPhone and Android.">
+<title>Skinny Fat Productions · Games and apps from Dublin</title>
+<meta name="description" content="Skinny Fat Productions is an independent studio in Dublin, Ireland, making games and apps for iPhone and Android. On the way: Soldier Rush, Spare a Billion and Ovid.">
+<link rel="preload" href="fonts/baloo2-800.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#bfe3ff">
 </head>
 <body>
 
@@ -16,107 +16,134 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html">
-      <span class="mark" aria-hidden="true">SF</span>
-      <span>Skinny Fat Productions</span>
-    </a>
+    <a class="logo" href="index.html" aria-label="Skinny Fat Productions home">Skinny Fat</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Apps</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="support.html">Support</a>
+      <a class="pill" href="#games">Games</a>
+      <a class="pill" href="#studio">Studio</a>
+      <a class="pill" href="support.html">Support</a>
+      <a class="pill pill-hi" href="mailto:business@skinnyfatproductions.com">Say hi</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="container hero-inner">
-      <div>
-        <p class="eyebrow">Independent app studio · Dublin, Ireland</p>
-        <h1>We make mobile apps and games.</h1>
-        <p class="lead">Skinny Fat Productions builds apps and games for iPhone and Android. Our first releases are on the way.</p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <span class="empty"></span><span class="soft"></span><span></span>
-        <span class="soft"></span><span class="logo">SF</span><span class="empty"></span>
-        <span></span><span class="empty"></span><span class="soft"></span>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <p class="eyebrow">Games and apps · Dublin, Ireland</p>
+      <div class="hero-grid">
+        <h1 class="wordmark" id="hero-title">
+          <span class="w-skinny">Skinny</span>
+          <span class="w-line"><span class="w-fat">Fat</span> <span class="w-prod">Productions</span></span>
+        </h1>
+        <div class="hero-side">
+          <p class="hero-lead">Little games with a lot going on. We're an independent studio in Dublin, making games and apps for iPhone and Android.</p>
+          <div class="buttons">
+            <a class="btn btn-ink" href="#games">See what's coming</a>
+            <a class="btn" href="mailto:business@skinnyfatproductions.com">Email us</a>
+          </div>
+          <ul class="on-the-way" aria-label="On the way">
+            <li class="on-the-way-label" aria-hidden="true">On the way:</li>
+            <li><a class="mini-icon" href="#soldier-rush"><img src="img/soldier-rush-icon.jpg" alt="Soldier Rush" width="320" height="320"></a></li>
+            <li><a class="mini-icon" href="#spare-a-billion"><img class="pixelated" src="img/spare-a-billion-icon.jpg" alt="Spare a Billion" width="256" height="256"></a></li>
+            <li><a class="mini-icon" href="#ovid"><img src="img/ovid-icon.jpg" alt="Ovid" width="320" height="320"></a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="apps" aria-labelledby="apps-title">
-    <div class="container">
-      <div class="section-head">
-        <h2 id="apps-title">Our apps</h2>
-        <p>On the App Store and Google Play</p>
-      </div>
-
-      <div class="app-slot">
-        <div class="icon-tile" aria-hidden="true">
-          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/><path d="M12 7.5v5M9.5 10h5"/></svg>
-        </div>
-        <div>
-          <h3>Our first apps are on the way</h3>
-          <p>Each one will appear here, with links to the App Store and Google Play, as soon as it's published.</p>
-        </div>
-      </div>
-
-      <!--
-        When the first app is published, replace the "app-slot" block above with this list,
-        and copy the <li> once per app:
-
-        <ul class="app-grid">
-          <li class="app-card">
-            <img src="images/app-name-icon.png" alt="">
-            <div>
-              <h3>App name</h3>
-              <p>One line about what the app does.</p>
-              <p class="links">
-                <a href="https://apps.apple.com/app/idXXXXXXXXXX">App Store</a>
-                <a href="https://play.google.com/store/apps/details?id=com.example.app">Google Play</a>
-                <a href="privacy.html#app-name">Privacy</a>
-              </p>
-            </div>
-          </li>
-        </ul>
-      -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Soldier Rush</span><span class="star">✦</span><span>Spare a Billion</span><span class="star g">✦</span><span>Ovid</span><span class="star l">✦</span><span>Coming soon</span><span class="star t">✦</span>
+      <span>Soldier Rush</span><span class="star">✦</span><span>Spare a Billion</span><span class="star g">✦</span><span>Ovid</span><span class="star l">✦</span><span>Coming soon</span><span class="star t">✦</span>
+      <span>Soldier Rush</span><span class="star">✦</span><span>Spare a Billion</span><span class="star g">✦</span><span>Ovid</span><span class="star l">✦</span><span>Coming soon</span><span class="star t">✦</span>
+      <span>Soldier Rush</span><span class="star">✦</span><span>Spare a Billion</span><span class="star g">✦</span><span>Ovid</span><span class="star l">✦</span><span>Coming soon</span><span class="star t">✦</span>
     </div>
+  </div>
+
+  <section id="games" aria-label="Our games">
+
+    <article class="game game-grass" id="soldier-rush" aria-labelledby="soldier-rush-title">
+      <div class="container game-inner">
+        <div class="game-text">
+          <div class="game-meta"><span class="game-num">01</span><span class="chip">Coming soon</span></div>
+          <h2 class="game-title" id="soldier-rush-title">Soldier Rush</h2>
+          <p class="game-genre">Army gate runner</p>
+          <p class="game-pitch">Pick the right gates, grow your squad and win the rush.</p>
+          <ul class="stores" aria-label="Coming to">
+            <li class="store"><small>Coming to the</small>App Store</li>
+            <li class="store"><small>Coming to</small>Google Play</li>
+          </ul>
+          <p class="fine-print">Not released yet. Soldier Rush is still in development, so the game, its title screen and its icon may change before launch.</p>
+        </div>
+        <div class="game-art">
+          <div class="phone-wrap">
+            <div class="phone"><img src="img/soldier-rush-screen.jpg" alt="Soldier Rush title screen: three toy soldiers face a giant zombie wizard on a city street, under the game's name in big multicoloured letters." width="600" height="1296" loading="lazy" decoding="async"></div>
+            <div class="app-icon"><img src="img/soldier-rush-icon.jpg" alt="" width="320" height="320" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="game game-sun game-flip" id="spare-a-billion" aria-labelledby="spare-a-billion-title">
+      <div class="container game-inner">
+        <div class="game-text">
+          <div class="game-meta"><span class="game-num">02</span><span class="chip">Coming soon</span></div>
+          <h2 class="game-title" id="spare-a-billion-title">Spare a Billion</h2>
+          <p class="game-genre">Idle tycoon</p>
+          <p class="game-pitch">A cheeky idle clicker. Tap your way from a cardboard box to a skyscraper.</p>
+          <ul class="stores" aria-label="Coming to">
+            <li class="store"><small>Coming to the</small>App Store</li>
+            <li class="store"><small>Coming to</small>Google Play</li>
+          </ul>
+          <p class="fine-print">Not released yet. Screenshot from a test build of the game, which may change before launch.</p>
+        </div>
+        <div class="game-art">
+          <div class="phone-wrap">
+            <div class="phone"><img src="img/spare-a-billion-screen.jpg" alt="Spare a Billion gameplay: a pixel-art street corner by a café, where the hero sits on his cardboard with his cat beside a growing row of coin stacks." width="600" height="1298" loading="lazy" decoding="async"></div>
+            <div class="app-icon"><img class="pixelated" src="img/spare-a-billion-icon.jpg" alt="" width="256" height="256" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="game game-lilac" id="ovid" aria-labelledby="ovid-title">
+      <div class="container game-inner">
+        <div class="game-text">
+          <div class="game-meta"><span class="game-num">03</span><span class="chip">Coming soon</span></div>
+          <h2 class="game-title" id="ovid-title">Ovid</h2>
+          <p class="game-genre">Cozy gaming companion</p>
+          <p class="game-pitch">A calm little buddy that lives in its own tiny gaming room and grows when you play healthy.</p>
+          <ul class="stores" aria-label="Coming to">
+            <li class="store"><small>Coming to the</small>App Store</li>
+            <li class="store"><small>Coming to</small>Google Play</li>
+          </ul>
+          <p class="fine-print">Not released yet. Screenshot from a test build of the app, which may change before launch.</p>
+        </div>
+        <div class="game-art">
+          <div class="phone-wrap">
+            <div class="phone"><img src="img/ovid-screen.jpg" alt="Ovid's Den: the little green Ovid, wearing headphones, sits on a rug in its cosy room with a window, a pennant and a desk with a monitor." width="600" height="1298" loading="lazy" decoding="async"></div>
+            <div class="app-icon"><img src="img/ovid-icon.jpg" alt="" width="320" height="320" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
   </section>
 
-  <section class="section" aria-labelledby="info-title">
-    <div class="container">
-      <div class="section-head">
-        <h2 id="info-title">Privacy, terms and support</h2>
-        <p>In plain English</p>
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="container studio-inner">
+      <div class="studio-head">
+        <p class="eyebrow">The studio</p>
+        <h2 id="studio-title">Small studio. <span class="word-sticker">Big</span> appetite.</h2>
+        <p class="made-in" aria-hidden="true">Made in<br>Dublin<small>Ireland</small></p>
       </div>
-
-      <div class="cards">
-        <a class="card" href="privacy.html">
-          <span class="icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.3-7.5 9.5-4.4-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg>
-          </span>
-          <h3>Privacy Policy</h3>
-          <p>What our website and apps collect, why, who it's shared with, and your rights.</p>
-          <span class="more">Read the policy →</span>
-        </a>
-        <a class="card" href="terms.html">
-          <span class="icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg>
-          </span>
-          <h3>Terms of Use</h3>
-          <p>The rules for using our apps, purchases and refunds, and your rights as a consumer.</p>
-          <span class="more">Read the terms →</span>
-        </a>
-        <a class="card" href="support.html">
-          <span class="icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/><path d="M9.8 9.5a2.3 2.3 0 0 1 4.4.9c0 1.5-2.2 2-2.2 3.1"/><path d="M12 16.5h.01"/></svg>
-          </span>
-          <h3>Support</h3>
-          <p>Help with an app, restoring purchases, refunds, and how to contact us.</p>
-          <span class="more">Get help →</span>
-        </a>
+      <div class="studio-body">
+        <p>Skinny Fat Productions is an independent studio in Dublin, Ireland. We make games and apps for iPhone and Android that take seconds to pick up and are hard to put down.</p>
+        <p>Got a question about one of our games, or want to work with us? Players, press and partners are all welcome.</p>
+        <a class="btn btn-email" href="mailto:business@skinnyfatproductions.com">business@skinnyfatproductions.com</a>
+        <p class="studio-links">Need help with a game? See <a href="support.html">Support</a>, our <a href="privacy.html">Privacy Policy</a> and our <a href="terms.html">Terms of Use</a>.</p>
       </div>
     </div>
   </section>
@@ -127,10 +154,7 @@
   <div class="container">
     <div class="footer-inner">
       <div class="footer-company">
-        <a class="brand" href="index.html">
-          <span class="mark" aria-hidden="true">SF</span>
-          <span>Skinny Fat Productions</span>
-        </a>
+        <p class="footer-brand">Skinny Fat Productions</p>
         <p>Registered in Ireland, company number 830576.<br>Registered office: Venture Hub, 136 Capel Street, Dublin 1, Dublin, D01 T2C9, Ireland.<br>Email: <a href="mailto:business@skinnyfatproductions.com">business@skinnyfatproductions.com</a></p>
       </div>
       <nav class="footer-links" aria-label="Legal and support">

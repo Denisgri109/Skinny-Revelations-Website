@@ -1,22 +1,38 @@
 # Skinny Fat Productions website
 
-A plain static website: no build step, no scripts, no cookies.
+A plain static website: no build step, no cookies, and nothing loaded from other companies' servers (the fonts are served from this site too, which the Privacy Policy promises).
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home page and the list of apps |
+| `index.html` | Home page: the studio and its three games |
 | `privacy.html` | Privacy Policy (the URL for App Store Connect and Google Play Console) |
 | `terms.html` | Terms of Use, including Apple's required end-user terms |
 | `support.html` | Support page (the Support URL for App Store Connect) |
-| `style.css` | Shared styles |
+| `style.css` | Shared styles (the sticker look: thick outlines, hard shadows, bright colours) |
+| `img/` | Game screenshots and app icons used on the home page |
+| `fonts/` | Baloo 2 (headings) and Nunito (text), with their SIL Open Font License files |
+| `favicon.svg` | The browser tab icon |
 | `CNAME` | Tells GitHub Pages to serve the site at skinnyfatproductions.com |
 
 ## Domain and email
 
 The site is live at https://skinnyfatproductions.com, hosted by GitHub Pages from the `main` branch. The domain and the business@skinnyfatproductions.com mailbox are with Hostinger. In Hostinger's DNS, the `@` A records point to GitHub Pages (185.199.108.153, .109, .110 and .111) and `www` is a CNAME to `denisgri109.github.io`. Leave the MX, SPF (TXT), DKIM and DMARC records alone: the email depends on them.
 
+## Game images
+
+Each image in `img/` comes from the game's own project, so it shows the game as it is now:
+
+| File | Taken from |
+|---|---|
+| `soldier-rush-screen.jpg`, `soldier-rush-icon.jpg` | Soldier Rush's splash screen and app icon (Unity project, `Assets/Art/UI`) |
+| `spare-a-billion-screen.jpg` | A screenshot of the 1.1.0 build at phone size |
+| `spare-a-billion-icon.jpg` | Spare a Billion's app icon (`mobile/assets/icon.png`) |
+| `ovid-screen.jpg`, `ovid-icon.jpg` | Ovid's Den screen from a test build, and its app icon |
+
+Screenshots are 600 pixels wide and icons 256 to 320 pixels, saved as JPEG. Replace them when a game's look changes.
+
 ## Before publishing an app
 
-1. Add the app to `index.html` (a ready-made block is in a comment there).
+1. In `index.html`, in the game's section, swap the two "Coming to" store labels for links to its App Store and Google Play pages, change "Coming soon" to "Out now", and remove its "Not released yet" note.
 2. Add the app's own section to `privacy.html` under "App-by-app details": what it collects, why, who it's shared with, how long it's kept, and how to delete it. Update the dates at the top of the page.
 3. Make the App Store "App Privacy" answers and the Google Play "Data safety" form match that section.
