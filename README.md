@@ -8,7 +8,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 | `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion` or `#ovid`) |
 | `terms.html` | Terms of Use, at https://skinnyfatproductions.com/terms, including Apple's required end-user terms |
 | `support.html` | Support page, at https://skinnyfatproductions.com/support (the Support URL for App Store Connect) |
-| `site.js` | The site's only script, loaded by every page: keeps `.html`, `index.html` and `#section` out of the address bar, and makes the home page's red email button copy the address (it shows COPIED for a moment). It runs only in the visitor's browser and sends nothing anywhere |
+| `site.js` | The site's only script, loaded by every page: keeps `.html`, `index.html` and `#section` out of the address bar, and makes the email buttons (Say hi, Email us, the home page's red address button) copy the address: each shows COPIED for a moment. A button copies when it has `data-copy` with the address. It runs only in the visitor's browser and sends nothing anywhere |
 | `style.css` | Shared styles (the sticker look: thick outlines, hard shadows, bright colours) |
 | `img/` | Game screenshots and app icons used on the home page |
 | `fonts/` | Baloo 2 (headings) and Nunito (text), with their SIL Open Font License files |

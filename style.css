@@ -81,6 +81,15 @@ a:hover {
 /* A section the home page's links moved focus to (index.html's script): no ring around the whole section */
 [tabindex="-1"]:focus { outline: none; }
 
+/* The email buttons that copy the address (site.js): their own text and COPIED share one spot, and the
+   button is as wide as the longer of the two, so it doesn't change size when the word changes. */
+a[data-copy] { display: inline-grid; place-items: center; }
+[data-copy] > .copy-label,
+[data-copy] > .copy-done { grid-area: 1 / 1; }
+[data-copy] > .copy-done,
+[data-copy].is-copied > .copy-label { visibility: hidden; }
+[data-copy].is-copied > .copy-done { visibility: visible; }
+
 /* The email address is one long word: let it break on very narrow screens */
 a[href^="mailto:"] { overflow-wrap: anywhere; }
 
@@ -293,8 +302,11 @@ strong, b { font-weight: 800; }
   align-items: flex-end;
   justify-content: space-between;
   gap: 48px 56px;
-  margin-top: 34px;
+  margin-top: 14px;
 }
+
+/* "Games and apps · Dublin, Ireland", under the studio's name */
+.hero-title .eyebrow { margin-top: 36px; }
 
 .wordmark {
   margin: 0;
@@ -481,7 +493,17 @@ li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
   line-height: 1;
 }
 
-.game-meta .chip { box-shadow: var(--pop-s); transform: rotate(-3deg); }
+/* "Coming soon", as tall as the number beside it and in the same size of type */
+.game-meta .chip {
+  display: inline-flex;
+  align-items: center;
+  height: 46px;
+  padding: 3px 18px 0;
+  font-size: 18px;
+  line-height: 1;
+  box-shadow: var(--pop-s);
+  transform: rotate(-3deg);
+}
 
 .game-title {
   margin: 4px 0 0;
@@ -1080,7 +1102,9 @@ tbody tr:last-child td { border-bottom: 0; }
 
   .hero { padding: 24px 0 68px; }
 
-  .hero-grid { margin-top: 26px; gap: 40px; }
+  .hero-grid { margin-top: 10px; gap: 40px; }
+
+  .hero-title .eyebrow { margin-top: 28px; }
 
   .w-fat { border-width: 4px; box-shadow: 7px 7px 0 var(--ink); }
 

@@ -32,10 +32,24 @@
     goTo(target, false);
   });
 
-  // The red email button on the home page (the user, 3 Dec 2026) copies the address instead of opening
-  // the mail app, says COPIED for a moment, then shows the address again. Where copying isn't
-  // possible, it opens the mail app as a plain email link would.
+  // The email buttons (the user, 3 Dec 2026: Say hi in every header, Email us, the red address button on
+  // the home page and the support page's Email us) copy the address instead of opening the mail app,
+  // say COPIED for a moment, then show their own text again. Where copying isn't possible, they open
+  // the mail app as a plain email link would. Each one is marked with data-copy in the page.
   var COPIED_FOR = 1600;
+
+  // Each button holds its own text and COPIED on top of each other, one hidden, so it's always wide
+  // enough for both and nothing around it moves when the word changes (style.css, [data-copy]).
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (button) {
+    var label = document.createElement('span');
+    label.className = 'copy-label';
+    while (button.firstChild) label.appendChild(button.firstChild);
+    var done = document.createElement('span');
+    done.className = 'copy-done';
+    done.textContent = 'COPIED';
+    button.appendChild(label);
+    button.appendChild(done);
+  });
 
   // The older way to copy, for browsers that refuse the clipboard API: select hidden text and copy it.
   function copyBySelecting(text, button) {
@@ -47,11 +61,11 @@
     box.style.opacity = '0';
     document.body.appendChild(box);
     box.select();
-    var done = false;
-    try { done = document.execCommand('copy'); } catch (err) { done = false; }
+    var copied = false;
+    try { copied = document.execCommand('copy'); } catch (err) { copied = false; }
     box.remove();
     button.focus({ preventScroll: true });
-    return done;
+    return copied;
   }
 
   document.addEventListener('click', function (e) {
@@ -65,18 +79,10 @@
     copying.catch(function () {
       if (!copyBySelecting(text, button)) throw new Error('copy refused');
     }).then(function () {
-      if (!button.dataset.label) {
-        button.dataset.label = button.textContent;
-        // Keep its size while the shorter word shows, so nothing around it moves.
-        button.style.minWidth = button.offsetWidth + 'px';
-        button.style.minHeight = button.offsetHeight + 'px';
-      }
-      button.textContent = 'COPIED';
+      button.classList.add('is-copied');
       clearTimeout(button.copiedTimer);
       button.copiedTimer = setTimeout(function () {
-        button.textContent = button.dataset.label;
-        delete button.dataset.label;
-        button.style.minWidth = button.style.minHeight = '';
+        button.classList.remove('is-copied');
       }, COPIED_FOR);
     }, function () {
       location.href = button.href;
