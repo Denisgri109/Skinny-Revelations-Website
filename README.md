@@ -9,6 +9,11 @@ A plain static website: no build step, no scripts, no cookies.
 | `terms.html` | Terms of Use, including Apple's required end-user terms |
 | `support.html` | Support page (the Support URL for App Store Connect) |
 | `style.css` | Shared styles |
+| `CNAME` | Tells GitHub Pages to serve the site at skinnyfatproductions.com |
+
+## Domain and email
+
+The site is live at https://skinnyfatproductions.com, hosted by GitHub Pages from the `main` branch. The domain and the business@skinnyfatproductions.com mailbox are with Hostinger. In Hostinger's DNS, the `@` A records point to GitHub Pages (185.199.108.153, .109, .110 and .111) and `www` is a CNAME to `denisgri109.github.io`. Leave the MX, SPF (TXT), DKIM and DMARC records alone: the email depends on them.
 
 ## Before publishing an app
 
