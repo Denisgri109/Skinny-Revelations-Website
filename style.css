@@ -35,6 +35,7 @@
   --grass: #7bd88f;
   --lilac: #c9b8ff;
   --tomato: #ff6b57;
+  --pink: #ffb0cf;
   --sky-tint: #e6f3ff;
   --sun-tint: #fff4c7;
   --grass-tint: #ddf6e2;
@@ -401,6 +402,7 @@ strong, b { font-weight: 800; }
 li:nth-child(2) > .mini-icon { transform: rotate(-6deg); }
 li:nth-child(3) > .mini-icon { transform: rotate(4deg); }
 li:nth-child(4) > .mini-icon { transform: rotate(-3deg); }
+li:nth-child(5) > .mini-icon { transform: rotate(5deg); }
 li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
 
 /* Home: the scrolling strip of game names */
@@ -430,6 +432,7 @@ li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
 .ticker-track .star { padding-left: 0.7em; padding-right: 0.7em; color: var(--sun); }
 .ticker-track .star.g { color: var(--grass); }
 .ticker-track .star.l { color: var(--lilac); }
+.ticker-track .star.p { color: var(--pink); }
 .ticker-track .star.t { color: var(--tomato); }
 
 @keyframes ticker {
@@ -450,6 +453,7 @@ li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
 .game-grass { --game-bg: var(--grass); }
 .game-sun { --game-bg: var(--sun); }
 .game-lilac { --game-bg: var(--lilac); }
+.game-pink { --game-bg: var(--pink); }
 
 .game-inner {
   display: flex;
@@ -1120,6 +1124,9 @@ tbody tr:last-child td { border-bottom: 0; }
   .hero-grid { margin-top: 10px; gap: 40px; }
 
   .hero-title .eyebrow { margin-top: 28px; }
+
+  /* On its own line, so the four icons stay together on the next one */
+  .on-the-way-label { flex-basis: 100%; }
 
   .w-fat { border-width: 4px; box-shadow: 7px 7px 0 var(--ink); }
 

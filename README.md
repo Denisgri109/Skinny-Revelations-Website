@@ -4,7 +4,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home page, at https://skinnyfatproductions.com/: the studio, QuietlyLoud and the three games on the way |
+| `index.html` | Home page, at https://skinnyfatproductions.com/: the studio, QuietlyLoud and the four games on the way |
 | `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion` or `#ovid`) |
 | `terms.html` | Terms of Use, at https://skinnyfatproductions.com/terms, including Apple's required end-user terms |
 | `support.html` | Support page, at https://skinnyfatproductions.com/support (the Support URL for App Store Connect) |
@@ -36,6 +36,7 @@ Each image in `img/` comes from the game's own project, so it shows the game as 
 | `spare-a-billion-icon.jpg` | Spare a Billion's app icon (`mobile/assets/icon.png`) |
 | `quietlyloud-screen.jpg`, `quietlyloud-icon.jpg` | `public/img/home-s.webp` from the quietlyloud.app website, and the app's icon. A Windows app, so the picture is 885 pixels wide and sits in a `.window` frame |
 | `ovid-screen.jpg`, `ovid-icon.jpg` | Ovid's Catch the Glow warm-up from a test build, and its app icon |
+| `boba-barista-screen.jpg`, `boba-barista-icon.jpg` | Level 23 from a test build and the app icon (Boba-Barista project, `docs/store/screenshots/app-store/2-level.jpg` and `docs/store/listing/app-store/icon-1024.png`). The screen has a little empty space added around it, most at the top where a phone shows its clock, so the frame's round corners cut nothing off |
 
 Screenshots are 600 pixels wide and icons 256 to 320 pixels, saved as JPEG. Replace them when a game's look changes.
 
