@@ -19,6 +19,10 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 
 Pages are linked by their clean addresses, with no `.html` or `index.html` (`/`, `/privacy`, `/terms`, `/support`): GitHub Pages serves `privacy.html` for `/privacy`. Links to a section (Games, Studio, the contents lists, an app's `/privacy#soldier-rush`) still use `#`, but `site.js` scrolls there and then shows the address without it. If someone opens an old `.html` address, `site.js` shows the clean one instead.
 
+## Company details
+
+Irish law (Companies Act 2014, section 151) wants the company's legal name and form, place of registration, number and registered office on its website. They are in the footer of all four pages, in "Who we are" on the privacy and terms pages, and the legal name is in the contact cards. Keep them, and change every copy together: search for `Skinny Revelation Limited`, `830576` and `Venture Hub`.
+
 ## Domain and email
 
 The site is live at https://skinnyfatproductions.com, hosted by GitHub Pages from the `main` branch. The domain and the business@skinnyfatproductions.com mailbox are with Hostinger. In Hostinger's DNS, the `@` A records point to GitHub Pages (185.199.108.153, .109, .110 and .111) and `www` is a CNAME to `denisgri109.github.io`. Leave the MX, SPF (TXT), DKIM and DMARC records alone: the email depends on them.
