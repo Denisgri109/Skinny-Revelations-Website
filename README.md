@@ -5,7 +5,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 | Page | Purpose |
 |---|---|
 | `index.html` | Home page, at https://skinnyfatproductions.com/: the studio, QuietlyLoud and the four games on the way |
-| `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion` or `#ovid`) |
+| `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion`, `#ovid` or `#boba-barista`) |
 | `terms.html` | Terms of Use, at https://skinnyfatproductions.com/terms, including Apple's required end-user terms |
 | `support.html` | Support page, at https://skinnyfatproductions.com/support (the Support URL for App Store Connect) |
 | `site.js` | The site's only script, loaded by every page: keeps `.html`, `index.html` and `#section` out of the address bar, and makes the email buttons (Say hi, Email us, the home page's red address button) copy the address: each shows COPIED for a moment. A button copies when it has `data-copy` with the address. It runs only in the visitor's browser and sends nothing anywhere |
@@ -15,7 +15,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 | `favicon.svg` | The browser tab icon |
 | `CNAME` | Tells GitHub Pages to serve the site at skinnyfatproductions.com |
 | `ovid/` | Ovid's own Privacy Policy, Terms of Use and support pages (`/ovid/privacy/`, `/ovid/terms/`, `/ovid/support/`): the same text the app shows. Don't edit them here: they're made by `npm run site` in Ovid's project (`pip-app`) and copied in from its `site/ovid/` folder |
-| `app-ads.txt` | Names the Google AdMob account allowed to sell ads in our games (publisher pub-2912096280736786). AdMob reads it from the developer website listed on each store page |
+| `app-ads.txt` | Names the Google AdMob accounts allowed to sell ads in our games: publisher pub-2912096280736786, and pub-6708837943562070 for Boba Barista. AdMob reads it from the developer website listed on each store page |
 
 Pages are linked by their clean addresses, with no `.html` or `index.html` (`/`, `/privacy`, `/terms`, `/support`): GitHub Pages serves `privacy.html` for `/privacy`. Links to a section (Games, Studio, the contents lists, an app's `/privacy#soldier-rush`) still use `#`, but `site.js` scrolls there and then shows the address without it. If someone opens an old `.html` address, `site.js` shows the clean one instead.
 
