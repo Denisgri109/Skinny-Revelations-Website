@@ -446,6 +446,7 @@ li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
   background-size: 22px 22px;
 }
 
+.game-cream { --game-bg: var(--sun-tint); }
 .game-grass { --game-bg: var(--grass); }
 .game-sun { --game-bg: var(--sun); }
 .game-lilac { --game-bg: var(--lilac); }
@@ -574,7 +575,21 @@ li > .mini-icon:hover { transform: rotate(0) translateY(-4px); }
   padding: 12px 30px 30px 12px;
 }
 
+/* QuietlyLoud is a Windows app, so it's shown in a window, not on a phone */
+.game-art-wide { flex-basis: 600px; }
+
 .phone-wrap { position: relative; }
+
+.window {
+  overflow: hidden;
+  border: 6px solid var(--ink);
+  border-radius: 20px;
+  background: var(--ink);
+  box-shadow: 0 0 0 5px var(--paper), 0 0 0 8px var(--ink), 13px 13px 0 8px var(--ink);
+  transform: rotate(2deg);
+}
+
+.window img { display: block; width: 100%; height: auto; }
 
 .phone {
   width: min(290px, 70vw);
@@ -1133,6 +1148,10 @@ tbody tr:last-child td { border-bottom: 0; }
   }
 
   .game-flip .app-icon { left: -30px; }
+
+  .game-art-wide { padding-left: 26px; }
+
+  .game-art-wide .app-icon { left: -20px; bottom: -22px; }
 
   .studio { padding: 80px 0 88px; }
 

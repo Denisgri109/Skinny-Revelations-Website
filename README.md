@@ -4,7 +4,7 @@ A plain static website: no build step, no cookies, and nothing loaded from other
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home page, at https://skinnyfatproductions.com/: the studio and its three games |
+| `index.html` | Home page, at https://skinnyfatproductions.com/: the studio, QuietlyLoud and the three games on the way |
 | `privacy.html` | Privacy Policy, at https://skinnyfatproductions.com/privacy (the URL for App Store Connect and Google Play Console; each game's section is `/privacy#soldier-rush`, `#spare-a-billion` or `#ovid`) |
 | `terms.html` | Terms of Use, at https://skinnyfatproductions.com/terms, including Apple's required end-user terms |
 | `support.html` | Support page, at https://skinnyfatproductions.com/support (the Support URL for App Store Connect) |
@@ -23,6 +23,8 @@ Pages are linked by their clean addresses, with no `.html` or `index.html` (`/`,
 
 The site is live at https://skinnyfatproductions.com, hosted by GitHub Pages from the `main` branch. The domain and the business@skinnyfatproductions.com mailbox are with Hostinger. In Hostinger's DNS, the `@` A records point to GitHub Pages (185.199.108.153, .109, .110 and .111) and `www` is a CNAME to `denisgri109.github.io`. Leave the MX, SPF (TXT), DKIM and DMARC records alone: the email depends on them.
 
+The `google-site-verification` tag in `index.html` proves to Google that the site is ours (Search Console and Play Console, 18 Dec 2026). Keep it: removing it undoes the proof.
+
 ## Game images
 
 Each image in `img/` comes from the game's own project, so it shows the game as it is now:
@@ -32,6 +34,7 @@ Each image in `img/` comes from the game's own project, so it shows the game as 
 | `soldier-rush-screen.jpg`, `soldier-rush-icon.jpg` | Soldier Rush's splash screen and app icon (Unity project, `Assets/Art/UI`) |
 | `spare-a-billion-screen.jpg` | A screenshot of the 1.1.0 build at phone size |
 | `spare-a-billion-icon.jpg` | Spare a Billion's app icon (`mobile/assets/icon.png`) |
+| `quietlyloud-screen.jpg`, `quietlyloud-icon.jpg` | `public/img/home-s.webp` from the quietlyloud.app website, and the app's icon. A Windows app, so the picture is 885 pixels wide and sits in a `.window` frame |
 | `ovid-screen.jpg`, `ovid-icon.jpg` | Ovid's Catch the Glow warm-up from a test build, and its app icon |
 
 Screenshots are 600 pixels wide and icons 256 to 320 pixels, saved as JPEG. Replace them when a game's look changes.
