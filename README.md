@@ -1,4 +1,4 @@
-# Skinny Fat Productions website
+# Skinny Revelation Limited website
 
 A plain static website: no build step, no cookies, and nothing loaded from other companies' servers (the fonts are served from this site too, which the Privacy Policy promises).
 
@@ -22,6 +22,8 @@ Pages are linked by their clean addresses, with no `.html` or `index.html` (`/`,
 ## Company details
 
 Irish law (Companies Act 2014, section 151) wants the company's legal name and form, place of registration, number and registered office on its website. They are in the footer of all four pages, in "Who we are" on the privacy and terms pages, and the legal name is in the contact cards. Keep them, and change every copy together: search for `Skinny Revelation Limited`, `830576` and `Venture Hub`.
+
+Always write the name in full, with "Limited": a company that uses any other name in public has to register it with the CRO. The site used the brand Skinny Fat Productions until 21 December 2026; only the web address and the mailbox still carry it, plus the `ovid/` pages until they are made again from Ovid's project.
 
 ## Domain and email
 

@@ -1,4 +1,4 @@
-/* Skinny Fat Productions: shared styles for every page.
+/* Skinny Revelation Limited: shared styles for every page.
    The look: stickers. Thick ink outlines, hard offset shadows, flat bright colours.
    Fonts are served from this site (see fonts/), never from another company's servers. */
 
@@ -326,24 +326,27 @@ strong, b { font-weight: 800; }
 
 .w-line {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.12em 0.16em;
-  margin-top: 0.1em;
+  flex-direction: column;
+  width: fit-content;
+  margin-top: 0.16em;
 }
 
-.w-fat {
+.w-revelation {
   display: inline-block;
-  padding: 0.07em 0.2em 0;
+  font-size: 0.62em;
+  line-height: 1;
+  padding: 0.12em 0.24em 0.02em;
   border: 5px solid var(--ink);
   border-radius: 0.17em;
   background: var(--sun);
   box-shadow: 10px 10px 0 var(--ink);
-  transform: rotate(-4deg);
+  transform: rotate(-3deg);
 }
 
-.w-prod {
-  display: inline-block;
+/* Hangs off the sticker's corner: beside it, the title would push the intro text to the next row */
+.w-limited {
+  align-self: flex-end;
+  margin-top: -8px;
   padding: 6px 16px 3px;
   border: var(--edge);
   border-radius: 999px;
@@ -1102,7 +1105,7 @@ tbody tr:last-child td { border-bottom: 0; }
     padding-bottom: 14px;
   }
 
-  .logo { font-size: 22px; padding: 5px 13px 2px; }
+  .logo { font-size: 20px; padding: 5px 13px 2px; }
 
   .site-nav { gap: 8px; }
 
@@ -1128,7 +1131,7 @@ tbody tr:last-child td { border-bottom: 0; }
   /* On its own line, so the four icons stay together on the next one */
   .on-the-way-label { flex-basis: 100%; }
 
-  .w-fat { border-width: 4px; box-shadow: 7px 7px 0 var(--ink); }
+  .w-revelation { border-width: 4px; box-shadow: 7px 7px 0 var(--ink); }
 
   .game-inner {
     gap: 40px;
